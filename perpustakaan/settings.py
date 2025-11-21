@@ -143,7 +143,7 @@ REST_FRAMEWORK = {
 CORS_ALLOW_ALL_ORIGINS = True
 
 SPECTACULAR_SETTINGS = {
-    'TITLE': 'API Pemesanan Lapangan',
+    'TITLE': 'API Pemesanan Buku Perpustakaan',
     'DESCRIPTION': 'Dokumentasi API untuk sistem perpustakaan',
     'VERSION': '1.0.0',
     'SERVE_INCLUDE_SCHEMA': False,
